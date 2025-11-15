@@ -1,0 +1,18 @@
+# Environment variables
+.env
+
+# IDEs
+.idea/
+
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+
+# Jupyter
+*.ipynb_checkpoints/
